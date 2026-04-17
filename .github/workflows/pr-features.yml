@@ -1,0 +1,49 @@
+name: PR Features
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    if: startsWith(github.head_ref, 'feature/')
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore
+        run: dotnet restore src/Lab5.slnx
+
+      - name: Build
+        run: dotnet build src/Lab5.slnx --no-restore
+
+      - name: Test
+        run: dotnet test src/Lab5.slnx --no-build --verbosity normal
+        
+  k6-tests:
+    if: startsWith(github.head_ref, 'feature/')
+    needs: build-and-test
+    runs-on: ubuntu-latest
+    
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Make testing script executable
+        run: chmod +x run-tests.sh
+        
+      - name: Run K6 Performance Tests
+        run: ./run-tests.sh
+        
+      - name: Upload k6 Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k6-feature-report
+          path: k6-tests/k6-report.html

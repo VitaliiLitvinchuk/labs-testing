@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: lab5db
+    ports:
+      - "5432:5432"
+
+  api:
+    build:
+      context: ./src
+      dockerfile: Lab5.Api/Dockerfile
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=lab5db;Username=postgres;Password=postgres
+      - ASPNETCORE_ENVIRONMENT=Development
+    ports:
+      - "5034:8080"
+    depends_on:
+      - db
+
+  k6:
+    image: grafana/k6:latest
+    volumes:
+      - ./k6-tests:/scripts
+    depends_on:
+      - api
+    # By default, do nothing so the container stays available to run transient commands, 
+    # or let the user run it via `docker-compose run`. 
+    # We will use overriding commands to run tests.

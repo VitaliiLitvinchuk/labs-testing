@@ -1,0 +1,12 @@
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/bin/Debug/net10.0/Lab5.Data.deps.json
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/bin/Debug/net10.0/Lab5.Data.dll
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/bin/Debug/net10.0/Lab5.Data.pdb
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.csproj.AssemblyReference.cache
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.AssemblyInfoInputs.cache
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.AssemblyInfo.cs
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.csproj.CoreCompileInputs.cache
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.dll
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/refint/Lab5.Data.dll
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/Lab5.Data.pdb
+/Users/vitaliilitvinchuk/Desktop/Testing/Lab-7/src/Lab5.Data/obj/Debug/net10.0/ref/Lab5.Data.dll
